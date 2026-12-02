@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en" class="is-locked">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bhagyashree &amp; Abhijeet — Wedding Invitation</title>
+  <meta name="description" content="Together with their families, Bhagyashree and Abhijeet invite you to celebrate their marriage.">
+  <meta name="theme-color" content="#ddd6cc">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bhagyashree &amp; Abhijeet — Wedding Invitation">
+  <meta property="og:description" content="Together with their families, Bhagyashree and Abhijeet invite you to celebrate their marriage.">
+  <meta property="og:image" content="assets/img/photo-couple.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23b8975a'/%3E%3Ctext x='32' y='41' font-family='Georgia,serif' font-size='24' text-anchor='middle' fill='%23fff'%3EB%26amp;A%3C/text%3E%3C/svg%3E">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/great-vibes-latin-400-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/montserrat-latin-400-normal.woff2" crossorigin>
+  <script>
+    // Defer fragment navigation until the envelope is opened.
+    window.invitationFragment = location.hash;
+    if (location.hash) history.replaceState(history.state, '', location.pathname + location.search);
+  </script>
+  <!-- scroll lock for the cover -->
+  <style>html.is-locked,html.is-locked body{overflow:hidden;scroll-behavior:auto}</style>
+  <link rel="stylesheet" href="styles.css">
+  <noscript><style>
+    html.is-locked, html.is-locked body { overflow: auto; height: auto; }
+    .cover, #noticeClose, .music, .scroll-cue, .petals, [data-js] { display: none !important; }
+    html.is-locked .invitation { position: static; visibility: visible; }
+    .card-column::before, .paper, .hero__envelope { opacity: 1; }
+    .paper { transform: none; }
+    .reveal { opacity: 1; translate: none; }
+    .nojs-note { display: block; }
+  </style></noscript>
+</head>
+<body>
+
+<!-- ============================================================
+     SVG definitions: filters, wax seal, ornaments
+     ============================================================ -->
+<svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <!-- rough, hand-torn edge for the paper card -->
+    <filter id="deckle" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="4" seed="11" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="9" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+
+    <!-- irregular rim for the wax seal -->
+    <filter id="seal-rough" x="-12%" y="-12%" width="124%" height="124%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="4" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+
+    <radialGradient id="seal-gold" gradientUnits="userSpaceOnUse" cx="44" cy="38" r="80">
+      <stop offset="0" stop-color="#f9ebbd"/>
+      <stop offset=".28" stop-color="#ddba6c"/>
+      <stop offset=".64" stop-color="#b48a3c"/>
+      <stop offset="1" stop-color="#7b5a21"/>
+    </radialGradient>
+    <linearGradient id="seal-inner" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9c732c"/>
+      <stop offset=".5" stop-color="#c6a052"/>
+      <stop offset="1" stop-color="#e9d294"/>
+    </linearGradient>
+
+    <!-- gold wax seal with the couple's monogram -->
+    <symbol id="seal" viewBox="0 0 120 120">
+      <g filter="url(#seal-rough)">
+        <circle cx="60" cy="60" r="49" fill="url(#seal-gold)"/>
+        <circle cx="27" cy="35" r="15" fill="url(#seal-gold)"/>
+        <circle cx="93" cy="84" r="13" fill="url(#seal-gold)"/>
+        <circle cx="89" cy="30" r="10" fill="url(#seal-gold)"/>
+        <circle cx="33" cy="91" r="11" fill="url(#seal-gold)"/>
+      </g>
+      <circle cx="60" cy="60" r="36.5" fill="url(#seal-inner)"/>
+      <circle cx="60" cy="60" r="36.5" fill="none" stroke="#6e4f1a" stroke-opacity=".55" stroke-width="1.2"/>
+      <circle cx="60" cy="60" r="32.5" fill="none" stroke="#f9ebbd" stroke-opacity=".6" stroke-width=".9" stroke-dasharray="1.4 3.2"/>
+      <text x="60" y="60" text-anchor="middle" dominant-baseline="central" font-family="'Great Vibes', cursive" font-size="27" fill="#fbf0cd" opacity=".6" transform="translate(.7 .9)">B&amp;A</text>
+      <text x="60" y="60" text-anchor="middle" dominant-baseline="central" font-family="'Great Vibes', cursive" font-size="27" fill="#664813">B&amp;A</text>
+    </symbol>
+
+    <!-- small divider -->
+    <symbol id="ornament" viewBox="0 0 120 16">
+      <path d="M2 8h38M80 8h38" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+      <path d="M60 2.5l5.5 5.5-5.5 5.5-5.5-5.5z" fill="none" stroke="currentColor" stroke-width="1"/>
+      <circle cx="48" cy="8" r="1.4" fill="currentColor"/>
+      <circle cx="72" cy="8" r="1.4" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="icon-heart" viewBox="0 0 24 24">
+      <path d="M12 20.5s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10.5c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24">
+      <path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24">
+      <path d="M12 21s6.5-6.1 6.5-11A6.5 6.5 0 0 0 5.5 10c0 4.9 6.5 11 6.5 11z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+      <circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    </symbol>
+    <symbol id="icon-note" viewBox="0 0 24 24">
+      <path d="M9 17.5V6.2l10-2v11.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="6.6" cy="17.5" r="2.6" fill="currentColor"/>
+      <circle cx="16.6" cy="15.5" r="2.6" fill="currentColor"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- Shown only while the sample date / venue / photos are placeholders -->
+<div class="notice" id="notice" role="status">
+  <span><strong>Preview</strong> — sample date &amp; venue. Edit before sharing.</span>
+  <button type="button" id="noticeClose" aria-label="Dismiss notice">&times;</button>
+</div>
+
+<div class="bg-photo" aria-hidden="true"></div>
+<img class="side-floral side-floral--left" src="assets/img/floral.webp" alt="">
+<img class="side-floral side-floral--right" src="assets/img/floral.webp" alt="">
+
+<!-- ============================================================
+     COVER — tap the envelope to open
+     ============================================================ -->
+<section class="cover" id="cover" aria-label="Invitation cover">
+  <div class="cover__inner">
+    <p class="cover__kicker">A celebration of love</p>
+
+    <div class="envelope" id="openInvitation" role="button" tabindex="0" aria-label="Open the invitation" aria-expanded="false">
+      <span class="envelope__back"></span>
+      <span class="envelope__letter" aria-hidden="true">
+        <img class="envelope__letter-floral" src="assets/img/floral.webp" alt="">
+        <span class="envelope__monogram gold-foil">B <i>&amp;</i> A</span>
+        <span class="envelope__letter-line"></span>
+      </span>
+      <span class="envelope__front">
+        <span class="envelope__side envelope__side--left"></span>
+        <span class="envelope__side envelope__side--right"></span>
+        <span class="envelope__bottom"></span>
+      </span>
+      <span class="envelope__flap">
+        <span class="envelope__flap-face envelope__flap-face--front">
+          <span class="envelope__script">You are invited!</span>
+        </span>
+        <span class="envelope__flap-face envelope__flap-face--liner"></span>
+      </span>
+      <span class="envelope__seal"><svg aria-hidden="true"><use href="#seal"/></svg></span>
+      <img class="envelope__floral envelope__floral--tr" src="assets/img/floral.webp" alt="">
+      <img class="envelope__floral envelope__floral--bl" src="assets/img/floral.webp" alt="">
+    </div>
+
+    <p class="cover__hint">Tap to open</p>
+    <p class="cover__sound"><svg aria-hidden="true"><use href="#icon-note"/></svg> Best experienced with sound</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     THE INVITATION
+     ============================================================ -->
+<main class="invitation" id="invitation" aria-hidden="true">
+  <div class="card-column">
+
+    <!-- hero: opened envelope + paper card -->
+    <header class="hero">
+      <div class="envelope envelope--open hero__envelope" aria-hidden="true">
+        <span class="envelope__back"></span>
+        <span class="envelope__front">
+          <span class="envelope__side envelope__side--left"></span>
+          <span class="envelope__side envelope__side--right"></span>
+          <span class="envelope__bottom"></span>
+        </span>
+        <span class="envelope__flap">
+          <span class="envelope__flap-face envelope__flap-face--front"></span>
+          <span class="envelope__flap-face envelope__flap-face--liner"></span>
+        </span>
+      </div>
+
+      <div class="paper" id="paper">
+        <img class="paper__floral paper__floral--tl" src="assets/img/floral.webp" alt="">
+        <p class="paper__invocation" data-bind="invocation" data-hide-empty>श्री गणेशाय नमः</p>
+        <h1 class="paper__names">
+          <span class="name gold-foil" data-bind="bride">Bhagyashree</span>
+          <span class="name__and">and</span>
+          <span class="name gold-foil" data-bind="groom">Abhijeet</span>
+        </h1>
+        <svg class="ornament" viewBox="0 0 120 16" aria-hidden="true"><use href="#ornament"/></svg>
+        <p class="paper__lines">
+          <span data-bind="hostLine">Together with their families</span>
+          <span data-bind="inviteLine">invite you to</span>
+          <span data-bind="eventLine">celebrate their marriage</span>
+        </p>
+        <img class="paper__floral paper__floral--br" src="assets/img/floral.webp" alt="">
+        <img class="paper__floral paper__floral--left" src="assets/img/floral.webp" alt="">
+      </div>
+
+      <img class="hero__floral hero__floral--tr" src="assets/img/floral.webp" alt="">
+    </header>
+
+    <!-- date & venue -->
+    <section class="leather reveal" id="details" aria-label="Date and venue">
+      <svg class="date-arch" viewBox="0 0 200 54" aria-hidden="true">
+        <path id="arch" d="M 6 50 A 120 120 0 0 1 194 50" fill="none"/>
+        <text><textPath href="#arch" xlink:href="#arch" startOffset="50%" text-anchor="middle" data-bind="weekday">SATURDAY</textPath></text>
+      </svg>
+      <p class="date-row">
+        <span class="date-row__m" data-bind="month">Feb</span>
+        <span class="date-row__d" data-bind="day">20</span>
+        <span class="date-row__y" data-bind="year">2027</span>
+      </p>
+      <p class="date-time" data-bind="time">At 7 PM</p>
+      <p class="venue-lines">
+        <span class="venue-lines__name" data-bind="venueName">The Royal Lawns</span>
+        <span data-bind="venueLine1" data-hide-empty>Baner Road</span>
+        <span data-bind="venueLine2" data-hide-empty>Pune, Maharashtra 411045</span>
+      </p>
+      <p class="leather__note" data-bind="note" data-hide-empty>Reception to follow</p>
+      <span class="twine" aria-hidden="true"></span>
+      <span class="seal" aria-hidden="true"><svg><use href="#seal"/></svg></span>
+    </section>
+
+    <!-- polaroids (rendered from the config) -->
+    <section class="moments" id="moments" aria-label="Photos">
+      <!-- fallback photos for visitors without JavaScript; app.js rebuilds this list from the config -->
+      <figure class="polaroid reveal"><img src="assets/img/photo-couple.jpg" alt="A bride and groom in ivory and gold wedding attire" width="600" height="900"><figcaption>Together</figcaption></figure>
+      <figure class="polaroid reveal"><img src="assets/img/photo-hands.jpg" alt="The couple holding hands, showing mehndi and wedding rings" width="600" height="600"><figcaption>Forever</figcaption></figure>
+    </section>
+
+    <div class="strip">
+      <a class="pill" href="#rsvp">RSVP here</a>
+    </div>
+
+    <!-- countdown -->
+    <section class="section reveal" aria-labelledby="cdTitle">
+      <p class="eyebrow">Counting down</p>
+      <h2 class="section__title" id="cdTitle">To the big day</h2>
+      <div class="countdown" id="countdown" role="timer" aria-live="off" aria-label="Time until the wedding">
+        <div class="cd"><span class="cd__num" data-cd="days">00</span><span class="cd__label">Days</span></div>
+        <div class="cd"><span class="cd__num" data-cd="hours">00</span><span class="cd__label">Hours</span></div>
+        <div class="cd"><span class="cd__num" data-cd="minutes">00</span><span class="cd__label">Minutes</span></div>
+        <div class="cd"><span class="cd__num" data-cd="seconds">00</span><span class="cd__label">Seconds</span></div>
+      </div>
+      <p class="countdown__done" id="countdownDone" hidden>The celebration has begun!</p>
+      <div class="actions">
+        <a class="btn btn--gold" id="gcal" data-js target="_blank" rel="noopener">Add to calendar</a>
+        <button class="btn btn--ghost" id="ics" data-js type="button">Download .ics</button>
+      </div>
+    </section>
+
+    <!-- venue -->
+    <section class="section reveal" id="venue" aria-labelledby="venueTitle">
+      <p class="eyebrow">The venue</p>
+      <h2 class="section__title" id="venueTitle" data-bind="venueName">The Royal Lawns</h2>
+      <p class="venue__addr" data-bind="venueAddress">Baner Road, Pune, Maharashtra 411045</p>
+      <div class="actions">
+        <a class="btn btn--gold" id="directions" data-js target="_blank" rel="noopener">Get directions</a>
+        <button class="btn btn--ghost" id="mapToggle" data-js type="button" aria-expanded="false" aria-controls="map">Show map</button>
+      </div>
+      <div class="map" id="map">
+        <div class="map__inner">
+          <iframe id="mapFrame" title="Map showing the venue" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- rsvp -->
+    <section class="section reveal" id="rsvp" aria-labelledby="rsvpTitle">
+      <p class="eyebrow">RSVP</p>
+      <h2 class="section__title" id="rsvpTitle">Will you join us?</h2>
+      <p class="rsvp__deadline" data-bind="rsvpDeadline" data-hide-empty>Kindly respond by 5 February 2027</p>
+      <p class="nojs-note">Please reply to the couple directly to let them know if you can make it.</p>
+
+      <form class="form" id="rsvpForm" data-js novalidate>
+        <div class="field">
+          <label for="rsvpName">Your name</label>
+          <input id="rsvpName" name="name" type="text" autocomplete="name" required placeholder="e.g. Rohan Deshmukh">
+        </div>
+        <div class="field">
+          <label for="rsvpContact">Phone or email <span>(optional)</span></label>
+          <input id="rsvpContact" name="contact" type="text" autocomplete="tel" placeholder="+91 98765 43210">
+        </div>
+        <fieldset class="field">
+          <legend>Will you be there?</legend>
+          <div class="choice">
+            <input type="radio" name="attending" id="attYes" value="yes" checked>
+            <label for="attYes"><svg aria-hidden="true"><use href="#icon-heart"/></svg>Joyfully accepts</label>
+            <input type="radio" name="attending" id="attNo" value="no">
+            <label for="attNo"><svg aria-hidden="true"><use href="#icon-heart"/></svg>Regretfully declines</label>
+          </div>
+        </fieldset>
+        <div class="field" id="guestsField">
+          <span class="label" id="guestsLabel">Number of guests</span>
+          <div class="stepper" role="group" aria-labelledby="guestsLabel">
+            <button type="button" id="guestsMinus" aria-label="One guest fewer">&minus;</button>
+            <output id="guestsOut">1</output>
+            <button type="button" id="guestsPlus" aria-label="One guest more">+</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="rsvpMessage">A note for the couple <span>(optional)</span></label>
+          <textarea id="rsvpMessage" name="message" rows="3" placeholder="Your blessings…"></textarea>
+        </div>
+        <p class="form__error" id="rsvpError" role="alert" hidden></p>
+        <button class="btn btn--gold btn--wide" type="submit">Send RSVP</button>
+      </form>
+
+      <div class="thanks" id="rsvpThanks" hidden>
+        <span class="thanks__icon"><svg aria-hidden="true"><use href="#icon-check"/></svg></span>
+        <h3>Thank you, <span id="thanksName"></span>!</h3>
+        <p id="thanksText"></p>
+        <div class="actions" id="thanksActions"></div>
+        <button class="textlink" id="rsvpEdit" type="button">Update response</button>
+      </div>
+    </section>
+
+    <!-- share -->
+    <section class="section reveal" aria-labelledby="shareTitle">
+      <p class="eyebrow">Spread the word</p>
+      <h2 class="section__title" id="shareTitle">Share the invitation</h2>
+      <div class="actions">
+        <button class="btn btn--gold" id="shareBtn" data-js type="button">Share</button>
+        <a class="btn btn--ghost" id="waShare" data-js target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p class="footer__love">With love</p>
+      <p class="footer__names gold-foil"><span data-bind="bride">Bhagyashree</span> <i>&amp;</i> <span data-bind="groom">Abhijeet</span></p>
+      <p class="footer__date" data-bind="fullDate">Saturday, 20 February 2027</p>
+    </footer>
+  </div>
+</main>
+
+<!-- drifting petals -->
+<canvas class="petals" id="petals" aria-hidden="true"></canvas>
+
+<button class="scroll-cue" id="scrollCue" type="button" aria-label="Scroll down">
+  <span>Scroll</span>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<button class="music" id="musicBtn" type="button" aria-pressed="false" aria-label="Play music" title="Play music">
+  <svg class="music__note" aria-hidden="true"><use href="#icon-note"/></svg>
+  <span class="music__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+</button>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo" hidden>
+  <button class="lightbox__close" id="lightboxClose" type="button" aria-label="Close photo">&times;</button>
+  <figure>
+    <img id="lightboxImg" alt="">
+    <figcaption id="lightboxCap"></figcaption>
+  </figure>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<audio id="music" src="assets/audio/music.mp3" preload="auto" loop playsinline></audio>
+
+<script src="app.js"></script>
+</body>
+</html>
